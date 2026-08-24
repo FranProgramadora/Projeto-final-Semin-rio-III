@@ -1,0 +1,146 @@
+/* Custom modern overrides for Bootstrap (Shadcn/Tailwind style) */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #fcfaf8 !important;
+  color: #291d17;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Typography & Layout */
+.text-muted {
+  color: #8c7b73 !important;
+}
+
+.bg-light {
+  background-color: #f7f3f0 !important;
+}
+
+.bg-primary {
+  background-color: #5c4033 !important;
+}
+
+.text-primary {
+  color: #5c4033 !important;
+}
+
+/* Cards (Flat, subtle border, minimal shadow) */
+.card {
+  border: 1px solid #e6e0da !important;
+  border-radius: 0.5rem !important;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+  background-color: #ffffff;
+  transition: none; /* Remove hover scaling for a more professional look */
+}
+
+/* Buttons (Solid brown for primary, crisp borders for secondary) */
+.btn {
+  border-radius: 0.375rem !important;
+  font-size: 0.875rem !important;
+  font-weight: 500 !important;
+  padding: 0.5rem 1rem !important;
+  transition: all 0.15s ease !important;
+}
+
+.btn-primary {
+  background-color: #5c4033 !important;
+  border-color: #5c4033 !important;
+  color: #ffffff !important;
+}
+
+.btn-primary:hover, .btn-primary:active {
+  background-color: #3e2723 !important;
+  border-color: #3e2723 !important;
+}
+
+.btn-outline-secondary {
+  border-color: #e6e0da !important;
+  color: #291d17 !important;
+  background-color: transparent !important;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #f7f3f0 !important;
+}
+
+.btn-outline-primary {
+  border-color: #e6e0da !important;
+  color: #5c4033 !important;
+}
+
+.btn-outline-primary:hover {
+  background-color: #f7f3f0 !important;
+  border-color: #5c4033 !important;
+}
+
+.btn-outline-danger {
+  color: #ef4444 !important;
+  border-color: #e6e0da !important;
+}
+
+.btn-outline-danger:hover {
+  background-color: #fef2f2 !important;
+  border-color: #fca5a5 !important;
+  color: #dc2626 !important;
+}
+
+/* Form Inputs (Crisp borders, brown focus ring) */
+.form-control, .form-select {
+  border-radius: 0.375rem !important;
+  padding: 0.5rem 0.75rem !important;
+  border: 1px solid #e6e0da !important;
+  font-size: 0.875rem !important;
+  color: #291d17 !important;
+  box-shadow: none !important;
+}
+
+.form-control:focus {
+  border-color: #5c4033 !important;
+  box-shadow: 0 0 0 1px #5c4033 !important;
+}
+
+.form-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #291d17;
+}
+
+/* Tables (Clean, muted headers, minimal dividers) */
+.table {
+  font-size: 0.875rem;
+  margin-bottom: 0;
+}
+
+.table > :not(caption) > * > * {
+  padding: 1rem 1rem;
+  border-bottom-color: #e6e0da;
+  background-color: transparent !important;
+}
+
+.table > thead > tr > th {
+  color: #8c7b73;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid #e6e0da;
+}
+
+.table-hover tbody tr:hover {
+  background-color: #f7f3f0 !important;
+}
+
+/* Badges */
+.badge {
+  font-weight: 500;
+  padding: 0.25rem 0.6rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+}
+
+.badge-outline {
+  border: 1px solid #e6e0da;
+  color: #291d17;
+  background-color: transparent;
+}
+
